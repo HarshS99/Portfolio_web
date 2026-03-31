@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Singh | Creative Developer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">HS</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Animated Background -->
+    <div class="bg-animation" id="bgAnimation"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">HS</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="hire-btn">Hire Me</button>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                <span>Available for Freelance Work</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line">Hi, I'm <span class="gradient">Harsh Singh</span></span>
+                <span class="line">Full Stack <span class="stroke">Developer</span></span>
+                <span class="line">& <span class="gradient">AI/ML Engineer</span></span>
+            </h1>
+            <p class="hero-description">
+                I build intelligent, scalable digital solutions.
+                Specializing in full-stack web development, backend architectures, and AI/ML integrations.
+            </p>
+            <div class="hero-buttons">
+                <a href="https://www.linkedin.com/in/harsh-singh-b49020301/?skipRedirect=true" class="btn-primary"
+                    target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-rocket"></i>
+                    View My Work
+                </a>
+                <div class="hero-socials">
+                    <a href="https://github.com/HarshS99" target="_blank" title="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/harsh-singh-b49020301/?skipRedirect=true" target="_blank"
+                        title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://x.com/harsh_sing97764" target="_blank" title="X (Twitter)"><i
+                            class="fab fa-x-twitter"></i></a>
+                    <a href="https://leetcode.com/u/harsh_singh9441/" target="_blank" title="LeetCode"><i
+                            class="fas fa-code"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image-wrapper">
+                <div class="hero-image-main">
+                    <img src="./image copy.png" alt="Harsh Singh">
+                </div>
+                <div class="floating-card card-1">
+                    <i class="fas fa-code" style="color: #667eea;"></i>
+                    <span>Developer</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-brain" style="color: #f093fb;"></i>
+                    <span>AI Expert</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-award" style="color: #43e97b;"></i>
+                    <span>5+ Years</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Get To Know Me</span>
+            <h2 class="section-title">About <span class="gradient">Me</span></h2>
+        </div>
+        <div class="about-container">
+            <div class="about-image reveal-left">
+                <div class="about-image-main">
+                    <img src="./image.png" alt="About Me">
+                </div>
+                <div class="experience-badge">
+                    <span class="number" data-count="2">0</span>
+                    <span class="text">Years of<br>Experience</span>
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <p class="about-text">
+                    I'm a passionate Full Stack Developer and AI/ML Engineer dedicated to building robust, modern
+                    applications. My journey started with a curiosity about web architectures, and it has evolved into a
+                    deep focus on designing intelligent machine learning systems and scalable software frameworks.
+                    <br><br>
+                    I believe in the power of clean code, seamless user experiences, and data-driven insights. Every
+                    project I take on is an opportunity to bridge the gap between elegant frontend interfaces and
+                    complex backend mechanisms.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="150">0</span>+
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="80">0</span>+
+                        <p class="stat-label">Happy Clients</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="25">0</span>+
+                        <p class="stat-label">Awards Won</p>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="info-item">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <span class="label">Name</span>
+                            <span class="value">Harsh Singh</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-calendar"></i>
+                        <div>
+                            <span class="label">Birthday</span>
+                            <span class="value">January 15, 1995</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="label">Email</span>
+                            <span class="value">hs0891084@gmail.com</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="label">Location</span>
+                            <span class="value">New York, USA</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://drive.google.com/uc?export=download&id=1t8zQByRewrPgJYI-fC_ZCSACHuAnw0L2"
+                    class="btn-primary" target="_blank">
+                    <i class="fas fa-download"></i>
+                    Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="section-header reveal">
+            <span class="section-subtitle">My Expertise</span>
+            <h2 class="section-title">Skills & <span class="gradient">Abilities</span></h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category reveal">
+                <h3 class="skill-category-title">
+                    <i class="fas fa-desktop"></i>
+                    Frontend Development
+                </h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">React.js / Next.js</span>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript / TypeScript</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">HTML/CSS</span>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">TailwindCSS</span>
+                        <span class="skill-percent">92%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="92%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <h3 class="skill-category-title">
+                    <i class="fas fa-server"></i>
+                    Backend Development
+                </h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Node.js & Express</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">REST APIs & GraphQL</span>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">SQL (PostgreSQL/MySQL)</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">NoSQL (MongoDB)</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <h3 class="skill-category-title">
+                    <i class="fas fa-brain"></i>
+                    AI & Machine Learning
+                </h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Python</span>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Machine Learning Models</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">LLMs & AI Agents</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Pandas & Data Science</span>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="section-header reveal">
+            <span class="section-subtitle">What I Do</span>
+            <h2 class="section-title">My <span class="gradient">Services</span></h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <span class="service-number">01</span>
+                <div class="service-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3 class="service-title">Full Stack Web Development</h3>
+                <p class="service-description">
+                    Building robust, responsive applications using React, Next.js, Node.js, and modern architectures.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="service-card reveal">
+                <span class="service-number">02</span>
+                <div class="service-icon" style="background: var(--gradient-2);">
+                    <i class="fas fa-server"></i>
+                </div>
+                <h3 class="service-title">Backend API Architecture</h3>
+                <p class="service-description">
+                    Designing scalable, secure RESTful APIs, microservices, and high-performance backend systems.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="service-card reveal">
+                <span class="service-number">03</span>
+                <div class="service-icon" style="background: var(--gradient-3);">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3 class="service-title">AI / LLM Integrations</h3>
+                <p class="service-description">
+                    Integrating autonomous AI Agents, custom LLM models, and intelligent chatbots into user workflows.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="service-card reveal">
+                <span class="service-number">04</span>
+                <div class="service-icon" style="background: var(--gradient-4);">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="service-title">Machine Learning Models</h3>
+                <p class="service-description">
+                    Developing and deploying custom ML models for predictive insights, automation, and decision making.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="service-card reveal">
+                <span class="service-number">05</span>
+                <div class="service-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3 class="service-title">Data Science Pipelines</h3>
+                <p class="service-description">
+                    Creating end-to-end data processing pipelines using Python, Pandas, and intelligent routing.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="service-card reveal">
+                <span class="service-number">06</span>
+                <div class="service-icon" style="background: var(--gradient-2);">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3 class="service-title">Scalability & Cloud</h3>
+                <p class="service-description">
+                    Ensuring applications are optimized, containerized via Docker, and robustly scaled for high traffic.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section" id="portfolio">
+        <div class="section-header reveal">
+            <span class="section-subtitle">My Work</span>
+            <h2 class="section-title">Featured <span class="gradient">Projects</span></h2>
+        </div>
+        <div class="portfolio-filters reveal">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            <button class="filter-btn" data-filter="ai">AI / ML</button>
+            <button class="filter-btn" data-filter="python">Python</button>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item reveal" data-category="ai">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop"
+                    alt="AI Journal System">
+                <div class="portfolio-overlay">
+                    <span class="portfolio-category">AI / ML</span>
+                    <h3 class="portfolio-title">AI Journal System</h3>
+                    <p class="portfolio-description">Full Stack AI-powered Journaling App.</p>
+                    <div class="portfolio-links">
+                        <a href="https://github.com/HarshS99/ai-journal-system" class="portfolio-link"
+                            target="_blank"><i class="fas fa-link"></i></a>
+                        <a href="https://github.com/HarshS99/ai-journal-system" class="portfolio-link"
+                            target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-category="python">
+                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=600&fit=crop"
+                    alt="Multi-Agent AI">
+                <div class="portfolio-overlay">
+                    <span class="portfolio-category">Python</span>
+                    <h3 class="portfolio-title">Multi-Agent AI System</h3>
+                    <p class="portfolio-description">Python Multi-Agent System using CrewAI framework.</p>
+                    <div class="portfolio-links">
+                        <a href="https://github.com/HarshS99/crewi-ai-multi-agent-system-" class="portfolio-link"
+                            target="_blank"><i class="fas fa-link"></i></a>
+                        <a href="https://github.com/HarshS99/crewi-ai-multi-agent-system-" class="portfolio-link"
+                            target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-category="fullstack">
+                <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=800&h=600&fit=crop"
+                    alt="LegalSeva.org">
+                <div class="portfolio-overlay">
+                    <span class="portfolio-category">Full Stack</span>
+                    <h3 class="portfolio-title">LegalSeva.org</h3>
+                    <p class="portfolio-description">Comprehensive web platform providing legal services.</p>
+                    <div class="portfolio-links">
+                        <a href="https://github.com/HarshS99/LegalSeva.org" class="portfolio-link" target="_blank"><i
+                                class="fas fa-link"></i></a>
+                        <a href="https://github.com/HarshS99/LegalSeva.org" class="portfolio-link" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-category="python">
+                <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=600&fit=crop"
+                    alt="Primetrade.ai">
+                <div class="portfolio-overlay">
+                    <span class="portfolio-category">Python</span>
+                    <h3 class="portfolio-title">Primetrade.ai</h3>
+                    <p class="portfolio-description">Python Trading AI System for algorithmic strategies.</p>
+                    <div class="portfolio-links">
+                        <a href="https://github.com/HarshS99/Primetrade.ai" class="portfolio-link" target="_blank"><i
+                                class="fas fa-link"></i></a>
+                        <a href="https://github.com/HarshS99/Primetrade.ai" class="portfolio-link" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-category="fullstack">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop"
+                    alt="CodeArena">
+                <div class="portfolio-overlay">
+                    <span class="portfolio-category">Full Stack</span>
+                    <h3 class="portfolio-title">CodeArena</h3>
+                    <p class="portfolio-description">Full Stack TypeScript application for programming challenges.</p>
+                    <div class="portfolio-links">
+                        <a href="https://github.com/HarshS99/codearena" class="portfolio-link" target="_blank"><i
+                                class="fas fa-link"></i></a>
+                        <a href="https://github.com/HarshS99/codearena" class="portfolio-link" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-category="ai">
+                <img src="https://images.unsplash.com/photo-1507146153580-69a1fe6d8aa1?w=800&h=600&fit=crop"
+                    alt="EmotionAI">
+                <div class="portfolio-overlay">
+                    <span class="portfolio-category">AI / ML</span>
+                    <h3 class="portfolio-title">EmotionAI</h3>
+                    <p class="portfolio-description">Machine Learning model for real-time Emotion Recognition.</p>
+                    <div class="portfolio-links">
+                        <a href="https://github.com/HarshS99/EmotionAI" class="portfolio-link" target="_blank"><i
+                                class="fas fa-link"></i></a>
+                        <a href="https://github.com/HarshS99/EmotionAI" class="portfolio-link" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+        <div class="section-header reveal">
+            <span class="section-subtitle">My Journey</span>
+            <h2 class="section-title">Work <span class="gradient">Experience</span></h2>
+        </div>
+        <div class="experience-container">
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">2022 - Present</span>
+                    <h3 class="timeline-title">Senior Full-Stack Developer</h3>
+                    <p class="timeline-company">Google Inc.</p>
+                    <p class="timeline-description">
+                        Leading development of scalable web applications, mentoring junior developers, and implementing
+                        best practices across the team.
+                    </p>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">2020 - 2022</span>
+                    <h3 class="timeline-title">Full-Stack Developer</h3>
+                    <p class="timeline-company">Microsoft Corporation</p>
+                    <p class="timeline-description">
+                        Developed and maintained multiple web applications using React, Node.js, and cloud technologies.
+                    </p>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">2019 - 2020</span>
+                    <h3 class="timeline-title">Frontend Developer</h3>
+                    <p class="timeline-company">Facebook (Meta)</p>
+                    <p class="timeline-description">
+                        Built responsive user interfaces and improved website performance by 40% through optimization
+                        techniques.
+                    </p>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">2018 - 2019</span>
+                    <h3 class="timeline-title">Junior Web Developer</h3>
+                    <p class="timeline-company">Startup Hub</p>
+                    <p class="timeline-description">
+                        Started my career building websites and learning modern development practices and methodologies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Testimonials</span>
+            <h2 class="section-title">What Clients <span class="gradient">Say</span></h2>
+        </div>
+        <div class="testimonials-container reveal">
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">
+                        Harsh is an exceptional developer who delivered beyond our expectations. His attention to detail
+                        and creative solutions made our project a huge success.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop"
+                                alt="Client">
+                        </div>
+                        <div>
+                            <h4 class="testimonial-name">Sarah Johnson</h4>
+                            <p class="testimonial-role">CEO, TechStart</p>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">
+                        Working with Harsh was a pleasure. He understood our vision perfectly and transformed it into a
+                        beautiful, functional website.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop"
+                                alt="Client">
+                        </div>
+                        <div>
+                            <h4 class="testimonial-name">Michael Chen</h4>
+                            <p class="testimonial-role">Founder, DesignCo</p>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">
+                        The best developer I've ever worked with. Professional, creative, and always delivers on time.
+                        Highly recommended!
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop"
+                                alt="Client">
+                        </div>
+                        <div>
+                            <h4 class="testimonial-name">Emily Davis</h4>
+                            <p class="testimonial-role">Marketing Director, Brand Plus</p>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">
+                        Harsh's expertise in both frontend and backend development is remarkable. He built our entire
+                        platform from scratch.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop"
+                                alt="Client">
+                        </div>
+                        <div>
+                            <h4 class="testimonial-name">David Wilson</h4>
+                            <p class="testimonial-role">CTO, InnovateTech</p>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Get In Touch</span>
+            <h2 class="section-title">Contact <span class="gradient">Me</span></h2>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info reveal-left">
+                <p>
+                    Have a project in mind? I'd love to hear about it. Let's discuss how we can work together to bring
+                    your ideas to life and create something amazing.
+                </p>
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="contact-method-label">Email</span>
+                            <span class="contact-method-value">hs0891084@gmail.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <span class="contact-method-label">Phone</span>
+                            <span class="contact-method-value">+91 9208200577</span>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="contact-method-label">Location</span>
+                            <span class="contact-method-value">Noida</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/HarshS99" target="_blank" class="social-link"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/harsh-singh-b49020301/?skipRedirect=true" target="_blank"
+                        class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://x.com/harsh_sing97764" target="_blank" class="social-link"><i
+                            class="fab fa-x-twitter"></i></a>
+                    <a href="https://leetcode.com/u/harsh_singh9441/" target="_blank" class="social-link"><i
+                            class="fas fa-code"></i></a>
+                </div>
+            </div>
+            <form class="contact-form reveal-right">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Harsh Singh" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="hs0891084@gmail.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Project Inquiry" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">HS</div>
+                <p>Creating digital experiences that inspire and innovate. Let's build something amazing together.</p>
+                <div class="social-links">
+                    <a href="https://github.com/HarshS99" target="_blank" class="social-link"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/harsh-singh-b49020301/?skipRedirect=true" target="_blank"
+                        class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://x.com/harsh_sing97764" target="_blank" class="social-link"><i
+                            class="fab fa-x-twitter"></i></a>
+                    <a href="https://leetcode.com/u/harsh_singh9441/" target="_blank" class="social-link"><i
+                            class="fas fa-code"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Mobile Apps</a></li>
+                    <li><a href="#">UI/UX Design</a></li>
+                    <li><a href="#">Branding</a></li>
+                    <li><a href="#">Consulting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Newsletter</h4>
+                <p style="opacity: 0.7; margin-bottom: 20px;">Subscribe to get the latest updates and tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email">
+                    <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2023 - 2027. Harsh Singh</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
