@@ -1,58 +1,80 @@
-# John Doe | Creative Developer Portfolio
+# Harsh Singh | Full Stack Developer & AI/ML Engineer
 
-This is a modern, responsive, and dynamic portfolio website built with HTML, CSS, and JavaScript.
+🚀 **Modern. Responsive. Intelligent.**  
+This is my official professional portfolio website, meticulously designed to showcase my expertise in building scalable web architectures and advanced Machine Learning systems.
+
+![Portfolio Preview](https://images.unsplash.com/photo-1547658719-da2b51169166?w=1200&h=400&fit=crop)
+
+---
+
+## ✨ Features
+- **High-Performance Architecture**: Modularized CSS and JS for fast loading and easy maintenance.
+- **AI/ML Focused**: Dedicated sections highlighting my experience with LLMs, Neural Networks, and Data Science.
+- **Glassmorphism UI**: A premium, state-of-the-art aesthetic with smooth gradients and interactive elements.
+- **Real-Time GitHub Integration**: Sections directly showcasing live repositories from my GitHub profile.
+- **Production-Ready**: Pre-configured for seamless deployment via Vercel and Docker.
+
+---
+
+## 🛠️ Technology Stack
+- **Frontend**: HTML5, Advanced CSS3 (Glassmorphism), Vanilla JavaScript (ES6+).
+- **Icons & Fonts**: Font Awesome 6.5.1, Google Fonts (Poppins & Playfair Display).
+- **DevOps**: Docker (Nginx-based containerization), Vercel Integration.
+- **Version Control**: Git / GitHub.
+
+---
 
 ## 🚀 Running Locally
 
-To run this project locally, simply start an HTTP server in this directory:
+To run this project on your machine, simply start an HTTP server in the root directory.
 
-### Using Python:
+### Using Python (Recommended):
 ```bash
 python3 -m http.server 8000
 ```
-Then navigate to `http://localhost:8000` in your web browser.
+Then navigate to `http://localhost:8000`.
 
-### Using Node.js (if `npx` is installed):
-```bash
-npx serve
-```
+---
 
 ## 🌍 Deployment Options
 
-This project consists of static files (`index.html`, `style.css`, `main.js`), meaning it can be deployed for free on a variety of modern platforms.
-
 ### 1. Vercel (Recommended)
-This project includes a `vercel.json` file.
-1. Install Vercel CLI: `npm i -g vercel`
-2. Run the deployment command:
-   ```bash
-   vercel --prod
-   ```
-3. Follow the prompts. Your site will be live in seconds!
+This project includes a `vercel.json` configuration for zero-config global hosting.
+1. Connect your repository to [Vercel](https://vercel.com).
+2. It will automatically detect the static assets and deploy your portfolio live.
 
-### 2. Netlify
-1. Drag and drop this folder onto the Netlify Drop webpage, OR
-2. Install Netlify CLI: `npm i -g netlify-cli`
-3. Run:
-   ```bash
-   netlify deploy --prod
-   ```
+### 2. Docker (VPS or Cloud)
+Containerize your portfolio for maximum portability:
+```bash
+# Build the image
+docker build -t harsh-portfolio .
 
-### 3. Docker (VPS or Cloud VMs)
-This project includes a `Dockerfile` powered by Nginx.
-1. Build the image:
-   ```bash
-   docker build -t portfolio-site .
-   ```
-2. Run the container:
-   ```bash
-   docker run -p 8080:80 portfolio-site
-   ```
-3. Visit `http://localhost:8080`!
+# Run the container
+docker run -d -p 8080:80 harsh-portfolio
+```
+Navigate to `http://localhost:8080`.
 
-## ✨ Features
-- Fully responsive design
-- Custom interactive cursor
-- Animated scroll and pre-loader
-- Glassmorphism UI components
-- Smooth page transitions and dynamic animations
+---
+
+## 📂 Project Structure
+```text
+.
+├── index.html       # Primary structure and semantic content
+├── style.css        # Advanced styling, glassmorphism, and animations
+├── main.js         # Interactive logic, preloader, and scroll effects
+├── vercel.json      # Vercel deployment configuration
+├── Dockerfile       # Nginx-based container configuration
+└── .gitignore       # Git exclusion rules
+```
+
+---
+
+## 🤝 Connect with Me
+- **GitHub**: [@HarshS99](https://github.com/HarshS99)
+- **LinkedIn**: [Harsh Singh](https://www.linkedin.com/in/harsh-singh-b49020301/)
+- **X (Twitter)**: [@harsh_sing97764](https://x.com/harsh_sing97764)
+- **LeetCode**: [Harsh Singh](https://leetcode.com/u/harsh_singh9441/)
+
+---
+
+⭐ **If you like this project, feel free to give it a star!**
